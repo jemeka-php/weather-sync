@@ -1,16 +1,4 @@
 Timestamp,Zone,T_current,T_min,T_max,Feels_Like,Humidity,Pressure,Wind_Speed,Wind_Direction,Cloudiness,Precipitation_1h,Precipitation_3h,Weather_Condition,Weather_Description,Visibility
-2024-12-20 17:00:00,Bende,33.2,33.2,33.2,33.2,19,999.8,7.1,38,35,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-20 17:00:00,Umuahia,33.1,33.1,33.1,33.1,18,991.5,10.2,36,84,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-20 17:00:00,Aba,34.5,34.5,34.5,34.5,18,1001.9,7.3,38,97,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-20 18:00:00,Bende,31.0,31.0,31.0,31.0,31,1000.0,2.3,67,75,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-20 18:00:00,Umuahia,30.9,30.9,30.9,30.9,28,991.8,4.3,45,100,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-20 18:00:00,Aba,33.1,33.1,33.1,33.1,19,1002.4,7.1,45,86,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-20 19:00:00,Bende,29.4,29.4,29.4,29.4,31,1000.8,0.9,101,100,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-20 19:00:00,Umuahia,29.7,29.7,29.7,29.7,34,992.5,0.6,72,100,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-20 19:00:00,Aba,32.0,32.0,32.0,32.0,20,1003.3,9.4,26,100,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-20 20:00:00,Umuahia,28.8,28.8,28.8,28.8,27,993.6,0.4,180,100,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-20 20:00:00,Aba,30.9,30.9,30.9,30.9,22,1004.5,4.2,140,100,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-20 20:00:00,Bende,28.6,28.6,28.6,28.6,31,1001.9,0.3,225,100,0.0,0.0,Unknown,Historical Data,10.0
 2024-12-20 21:00:00,Aba,27.4,27.4,27.4,27.4,44,1005.8,12.2,172,100,0.0,0.0,Unknown,Historical Data,10.0
 2024-12-20 21:00:00,Bende,27.5,27.5,27.5,27.5,32,1003.0,1.5,159,100,0.0,0.0,Unknown,Historical Data,10.0
 2024-12-20 21:00:00,Umuahia,27.5,27.5,27.5,27.5,29,994.6,2.9,173,100,0.0,0.0,Unknown,Historical Data,10.0
@@ -39495,3 +39483,6 @@ Timestamp,Zone,T_current,T_min,T_max,Feels_Like,Humidity,Pressure,Wind_Speed,Win
 2026-12-20 16:46:29,Aba,31.96,31.96,31.96,30.55,28,1010.0,2.63,188,62,0.0,0.0,Clouds,broken clouds,10.0
 2026-12-20 16:46:30,Umuahia,31.26,31.26,31.26,29.52,24,1010.0,1.5,186,48,0.0,0.0,Clouds,scattered clouds,10.0
 2026-12-20 16:46:32,Bende,31.29,31.29,31.29,29.55,24,1009.0,0.41,145,47,0.0,0.0,Clouds,scattered clouds,10.0
+2026-12-20 20:26:20,Aba,26.16,26.16,26.16,26.16,66,1014.0,3.42,213,0,0.0,0.0,Clear,clear sky,10.0
+2026-12-20 20:26:21,Umuahia,25.86,25.86,25.86,25.57,41,1014.0,3.75,193,0,0.0,0.0,Clear,clear sky,10.0
+2026-12-20 20:26:22,Bende,25.99,25.99,25.99,25.99,38,1013.0,2.84,190,0,0.0,0.0,Clear,clear sky,10.0
