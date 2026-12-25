@@ -1,19 +1,4 @@
 Timestamp,Zone,T_current,T_min,T_max,Feels_Like,Humidity,Pressure,Wind_Speed,Wind_Direction,Cloudiness,Precipitation_1h,Precipitation_3h,Weather_Condition,Weather_Description,Visibility
-2024-12-24 22:00:00,Aba,27.0,27.0,27.0,27.0,83,1005.6,13.4,200,43,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-24 22:00:00,Umuahia,27.0,27.0,27.0,27.0,79,994.4,14.5,195,3,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-24 22:00:00,Bende,27.3,27.3,27.3,27.3,79,1003.0,13.4,176,4,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-24 23:00:00,Umuahia,26.2,26.2,26.2,26.2,83,994.5,13.4,206,17,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-24 23:00:00,Aba,26.8,26.8,26.8,26.8,85,1005.5,11.0,208,45,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-24 23:00:00,Bende,26.5,26.5,26.5,26.5,85,1002.9,12.1,183,20,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-25 00:00:00,Bende,26.0,26.0,26.0,26.0,87,1002.7,9.5,207,68,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-25 00:00:00,Umuahia,25.7,25.7,25.7,25.7,87,994.3,11.2,217,100,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-25 00:00:00,Aba,26.4,26.4,26.4,26.4,87,1005.3,9.2,220,100,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-25 01:00:00,Umuahia,25.2,25.2,25.2,25.2,90,993.8,10.2,216,87,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-25 01:00:00,Aba,26.3,26.3,26.3,26.3,87,1004.6,10.1,223,81,0.1,0.0,Unknown,Historical Data,10.0
-2024-12-25 01:00:00,Bende,25.7,25.7,25.7,25.7,89,1002.2,8.9,209,90,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-25 02:00:00,Aba,26.1,26.1,26.1,26.1,89,1003.9,8.7,233,32,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-25 02:00:00,Bende,25.6,25.6,25.6,25.6,91,1001.6,7.2,208,100,0.0,0.0,Unknown,Historical Data,10.0
-2024-12-25 02:00:00,Umuahia,25.3,25.3,25.3,25.3,90,993.1,10.2,225,100,0.0,0.0,Unknown,Historical Data,10.0
 2024-12-25 03:00:00,Aba,25.6,25.6,25.6,25.6,92,1003.5,7.3,245,30,0.0,0.0,Unknown,Historical Data,10.0
 2024-12-25 03:00:00,Bende,25.8,25.8,25.8,25.8,90,1001.3,5.0,226,100,0.0,0.0,Unknown,Historical Data,10.0
 2024-12-25 03:00:00,Umuahia,25.3,25.3,25.3,25.3,90,992.9,8.3,240,100,0.0,0.0,Unknown,Historical Data,10.0
@@ -39240,3 +39225,6 @@ Timestamp,Zone,T_current,T_min,T_max,Feels_Like,Humidity,Pressure,Wind_Speed,Win
 2026-12-24 21:49:07,Aba,25.95,25.95,25.95,25.95,81,1013.0,2.65,207,34,0.0,0.0,Clouds,scattered clouds,10.0
 2026-12-24 21:49:08,Umuahia,25.11,25.11,25.11,25.87,84,1013.0,2.71,208,64,0.0,0.0,Clouds,broken clouds,10.0
 2026-12-24 21:49:09,Bende,25.78,25.78,25.78,26.53,81,1013.0,2.73,197,55,0.0,0.0,Clouds,broken clouds,10.0
+2026-12-25 02:08:05,Aba,24.88,24.88,24.88,25.77,90,1011.0,1.74,218,27,0.0,0.0,Clouds,scattered clouds,10.0
+2026-12-25 02:08:06,Umuahia,23.78,23.78,23.78,24.56,90,1011.0,1.64,218,33,0.0,0.0,Clouds,scattered clouds,10.0
+2026-12-25 02:08:07,Bende,24.32,24.32,24.32,25.16,90,1011.0,1.42,203,33,0.0,0.0,Clouds,scattered clouds,10.0
